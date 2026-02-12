@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Hug Day 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    
+    <div class="container">
+        <!-- Animated Background -->
+        <div class="animated-bg">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Header Section -->
+            <div class="header-section">
+                <div class="hearts-container">
+                    <div class="heart heart-float"></div>
+                    <div class="heart heart-float"></div>
+                    <div class="heart heart-float"></div>
+                </div>
+
+                <h1 class="title">Happy Hug Day</h1>
+                <p class="subtitle">For My Love Across The Distance 💕</p>
+                <p class="tagline">Every hug, kiss, and message brings us closer together</p>
+            </div>
+
+            <div class="emoji-rain">
+                <span class="rain-emoji">🤗</span>
+                <span class="rain-emoji">💕</span>
+                <span class="rain-emoji">❤️</span>
+                <span class="rain-emoji">🌹</span>
+                <span class="rain-emoji">✨</span>
+                <span class="rain-emoji">😍</span>
+                <span class="rain-emoji">💑</span>
+                <span class="rain-emoji">🎀</span>
+            </div>
+
+            <div class="message-box">
+                <p class="message">Today is the day to celebrate the warmth of a hug, the comfort of being close, and the love we share. Every moment with you is precious.</p>
+            </div>
+
+            <!-- Interactive Section -->
+            <div class="interactive-section">
+                <button class="hug-button" id="hugButton">
+                    <span class="hug-text">Send a Virtual Hug</span>
+                    <span class="hug-emoji">🤗</span>
+                </button>
+            </div>
+
+            <!-- Floating Messages -->
+            <div class="floating-messages">
+                <div class="float-msg msg1">You're Amazing</div>
+                <div class="float-msg msg2">I Love You</div>
+                <div class="float-msg msg3">Forever Yours</div>
+                <div class="float-msg msg4">My Sunshine</div>
+            </div>
+
+            <!-- Gallery Section -->
+            <div class="gallery-section">
+                <h2>Why I Love You ❤️</h2>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <div class="reason-number">🤗</div>
+                        <p>Your smile brightens my darkest days</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-number">😊</div>
+                        <p>Your laugh is the best music I know</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-number">💫</div>
+                        <p>Your kindness inspires me daily</p>
+                    </div>
+                    <div class="reason-card">
+                        <div class="reason-number">💕</div>
+                        <p>Your hugs heal any pain</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animation Counter -->
+            <div class="hug-counter">
+                <h3>Hugs Sent Today: <span id="hugCount">0</span></h3>
+            </div>
+
+            <!-- Special Effects Section -->
+            <div class="special-effects">
+                <h3>More Ways to Show Love</h3>
+                <div class="special-buttons">
+                    <button class="special-btn kiss-btn" title="Send a Kiss">💋 Kiss</button>
+                    <button class="special-btn dance-btn" title="Let's Dance">💃 Dance</button>
+                    <button class="special-btn music-btn" title="Love Song">🎵 Song</button>
+                    <button class="special-btn flowers-btn" title="Rose Bouquet">🌹 Flowers</button>
+                </div>
+            </div>
+
+            <!-- Love Counter Stats -->
+            <div class="love-stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="hugStat">0</div>
+                    <div class="stat-label">Hugs Sent</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="kissStat">0</div>
+                    <div class="stat-label">Kisses Sent</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="emotionStat">∞</div>
+                    <div class="stat-label">Love Level</div>
+                </div>
+            </div>
+
+            <!-- Our Song Section -->
+            <div class="our-song-section">
+                <h2>🎵 Our Song 🎵</h2>
+                <div class="song-card">
+                    <p class="song-dedication">உனக்காக பொறந்தேனே எனதழகா...</p>
+                    <p class="song-title">A Song For You</p>
+                    <p class="song-artist">Playing in my heart for you 💕</p>
+                    <button class="play-song-btn" id="playSongBtn">▶️ Play Our Song</button>
+                </div>
+            </div>
+
+            <!-- Particle Effect Container -->
+            <div class="particles"></div>
+        </div>
+    </div>
+
+    <!-- Floating Element Container -->
+    <div id="floating-elements"></div>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle">🔊</button>
+   
+    <audio id="ourSongAudio" preload="auto">
+        <source src="Unakaga Poranthene Male Ringtone.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
